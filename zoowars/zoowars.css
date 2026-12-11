@@ -84,6 +84,11 @@ body {
   gap: 14px;
 }
 
+.zoowars-trial-link {
+  margin-top: 14px;
+  text-align: center;
+}
+
 .zoowars-social-links {
   display: flex;
   flex-wrap: wrap;

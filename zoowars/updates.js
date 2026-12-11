@@ -31,12 +31,17 @@ function renderSection(section) {
         .join("")
     : "";
 
+  const link = section.link
+    ? `<p><a href="${escapeHtml(section.link.url)}">${escapeHtml(section.link.text)}</a></p>`
+    : "";
+
   return `
     <section class="zoowars-update-detail">
       <h3>${escapeHtml(section.heading)}</h3>
       ${paragraphs}
       ${items}
       ${notes}
+      ${link}
     </section>
   `;
 }

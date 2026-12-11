@@ -29,6 +29,7 @@ async function loadNews() {
           <time datetime="${featured.date}">${featured.displayDate}</time>
           <h3>${featuredTitle}</h3>
           <p>${featured.body}</p>
+          ${featured.link ? `<p><a href="${featured.link.url}">${featured.link.text}</a></p>` : ""}
         </article>
       `
       : "";

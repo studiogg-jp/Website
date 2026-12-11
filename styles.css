@@ -284,6 +284,14 @@ time {
   font-size: 1.02rem;
 }
 
+.game-action-row {
+  display: flex;
+  flex: 0 0 100%;
+  flex-wrap: wrap;
+  justify-content: inherit;
+  gap: 12px;
+}
+
 .store-coming-soon {
   display: inline-flex;
   flex-direction: column;
@@ -491,6 +499,14 @@ time {
 
 .button.secondary {
   background: rgba(255, 255, 255, 0.96);
+}
+
+.button.browser-trial-button {
+  min-height: 54px;
+  padding: 0 24px;
+  border-radius: 14px;
+  font-size: 1.02rem;
+  font-weight: 700;
 }
 
 .button-disabled {
